@@ -37,7 +37,7 @@ Performed a manual Secure Code Review (SAST) of a Python Flask and MySQL login a
 
 🔗 Repository:
 
-https://github.com/Miracle-Godwin-Ogbo/CodeAlpha_Secure_Code_Review
+https://github.com/Miracle-Godwin-Ogbo/CodeAlpha_Secure_Code_Review_Login_System_Flask_MySQL
 
 ---
 
